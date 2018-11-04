@@ -1,11 +1,6 @@
-Welcome to the CodeAnalyzer.AdditionalRules wiki!
+## 1. Added line length constraint, that can be set from stylecop.json file
 
-
-# Rules
-
-* Added line length constraint, that can be set from stylecop.json file
-
-# How to install 
+## How to install 
 * Download from nuget `CodeAnalyzers.AdditionalRules` or run `Install-Package CodeAnalyzers.AdditionalRules -Version 1.0.2`
 * Add stylecop.json into the settings of your project
 * Add to readabilityRules the new settings: 
